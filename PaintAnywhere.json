@@ -1,0 +1,12 @@
+{
+  "id": "PaintAnywhere",
+  "name": "PaintAnywhere",
+  "author": "huxx,骷髅人",
+  "description": "热键：F5 画笔模式，F6 橡皮模式，F7 清屏。\nHotkeys: F5 Brush, F6 Eraser, F7 Clear.本mod允许你直接在塔楼 而并非地图上涂鸦\n“让怪物见识一下幼儿园中班的艺术暴击",
+  
+  "version": "v0.0.1",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}
